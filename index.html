@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="theme-color" content="#a4def3">
+    <meta name="description" content="Build your AI in a bedroom. Launch new models, hire a team and grow a company in this isometric pixel-art tycoon game.">
+    <title>Model Company</title>
+    <link rel="icon" href="./mark.svg">
+    <script async id="pixi" src="https://cdn.jsdelivr.net/npm/pixi.js@8.6.6/dist/pixi.min.js"></script>
+    <script type="module" crossorigin src="./game.js"></script>
+    <link rel="stylesheet" crossorigin href="./index.css">
+  </head>
+  <body>
+    <main id="game">
+      <div id="world"></div>
+      <section id="welcome"></section>
+      <section id="hud" hidden>
+        <header id="top"></header>
+        <div id="viewtools"></div>
+        <footer id="dock"></footer>
+      </section>
+      <aside id="notice" role="status"></aside>
+      <div id="effects"></div>
+    </main>
+    <dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+  </body>
+</html>
